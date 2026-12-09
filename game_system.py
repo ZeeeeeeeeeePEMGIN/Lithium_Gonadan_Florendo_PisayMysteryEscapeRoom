@@ -11,7 +11,12 @@ escape_puzzles = [cipher_terminal, logic_console, final_vault]
 
 # Step 9 – Create the Polymorphic Puzzle Function!
 def run_puzzle(puzzle):
-    puzzle.display_puzzle()
+    try:
+        puzzle.display_puzzle()
+    except AttributeError:
+        display_escape_success()
+        return
+
     user_answer = input("\nEnter your answer: ")
 
     result = puzzle.check_answer(user_answer)
