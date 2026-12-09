@@ -1,5 +1,6 @@
 from abc import ABC, abstractmethod
 
+# Step 4 – Create the Abstract Parent Class
 class EscapePuzzle(ABC):
     def __init__(self, puzzle_name, answer):
         self.puzzle_name = puzzle_name
