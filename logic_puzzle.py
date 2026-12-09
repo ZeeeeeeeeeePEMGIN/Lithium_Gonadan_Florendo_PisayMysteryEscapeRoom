@@ -1,5 +1,6 @@
 from escape_puzzle import EscapePuzzle
 
+# Step 6 – Develop the Logic Console
 class LogicPuzzle(EscapePuzzle):
     def __init__(self):
         super().__init__("Logic Console", "15")
