@@ -6,7 +6,7 @@ class CipherPuzzle(EscapePuzzle):
         super().__init__("Cipher Terminal", "PISAY")
 
     def display_puzzle(self):
-        print("\n\n===== CIPHER TERMINAL =====")
+        print("\n===== CIPHER TERMINAL =====")
         print("Decode the encrypted message:")
         print("QJTBZ")
         print("Hint: Move each letter one position")
